@@ -1,6 +1,6 @@
 # Linux Subsystems for Windows (LSW)
 
-LSW is a shell-based utility for running Windows subsystems (PowerShell, CMD, and more) on Linux using Wine and Winetricks. It provides a simple interface for launching shells, installing Windows executables, and managing packages via Winetricks.
+LSW is a shell-based utility for running Windows subsystems (PowerShell, CMD, and more in the future) on Linux using Wine and Winetricks. It provides a simple interface for launching shells, installing Windows executables, and managing packages via Winetricks.
 
 ## Features
 - Launch PowerShell and CMD via Wine
@@ -54,8 +54,7 @@ After installation, you can launch the interface directly:
 - **test_interface.sh**: (For future use) Script for testing interface.sh functionality
 
 ## Requirements
-- Linux system with sudo/root access
-- Wine, Winetricks, Figlet (installed by the script)
+There are NO requirements,as the installer configures and installs all dependencies.
 
 ## Notes
 - The installer detects your package manager (apt, dnf, pacman)
