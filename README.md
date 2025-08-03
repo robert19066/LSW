@@ -1,5 +1,7 @@
 # Linux Subsystems for Windows (LSW)
 
+**THIS IS AN PRIVATE REPOSITORY ONLY FOR WORKING,THIS REPOSITORY WILL BE PUBLIC**
+
 LSW is a shell-based utility for running Windows subsystems (PowerShell, CMD, and more in the future) on Linux using Wine and Winetricks. It provides a simple interface for launching shells, installing Windows executables, and managing packages via Winetricks.
 
 ## Features
