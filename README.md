@@ -62,14 +62,6 @@
 ./main.sh [command]
 ```
 
-**Available commands:**
-- `start` or `up` - Start the Windows VM
-- `stop` or `down` - Stop the Windows VM  
-- `restart` - Restart the Windows VM
-- `config` - Run configuration wizard
-- `status` - Show current VM status
-- `logs` - View container logs
-- `help` - Show help information
 
 ### Interactive Menu
 
@@ -113,6 +105,7 @@ Once your Windows VM is running, you can access it via:
 ### Configuration File Structure
 
 LSW uses a Docker Compose file (`compose.yml`) for configuration:
+Also there is a default one!
 
 ```yaml
 services:
