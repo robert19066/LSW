@@ -69,8 +69,8 @@ Run `./main.sh` without arguments to access the interactive menu:
 
 ```
 ╔══════════════════════════════════════════════╗
-║              LSW v4.1 Enhanced              ║
-║        Linux Subsystems for Windows         ║
+║              LSW v4.5 Enhanced               ║
+║        Linux Subsystems for Windows          ║
 ║            Docker-based VM Solution          ║
 ╚══════════════════════════════════════════════╝
 
