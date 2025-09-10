@@ -4,11 +4,11 @@ services:
         image: dockurr/windows
         container_name: windows
         environment:
-            VERSION: "xp"
-            DISK_SIZE: "20G"
+            VERSION: "10"
+            DISK_SIZE: "32G"
             RAM_SIZE: "4G"
-            CPU_CORES: "4"
-            USERNAME: "Xptest"
+            CPU_CORES: "2"
+            USERNAME: "user"
             PASSWORD: "pass"
             LANGUAGE: "English"
             KEYBOARD: "en-US"
@@ -17,3 +17,10 @@ services:
         ports:
             - "3389:3389"
             - "8006:8006"
+        volumes:
+            - ./windows:/storage
+        devices:
+            - /dev/kvm
+        cap_add:
+            - NET_ADMIN
+        restart: unless-stopped
