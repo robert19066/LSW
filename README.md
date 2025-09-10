@@ -258,7 +258,7 @@ You are free to use, modify, and distribute this software, provided that any der
 
 See the full license text at: https://www.gnu.org/licenses/gpl-3.0.html
 
-## 🙏 Acknowledgments
+## 🙏 Special Thanks to:
 
 - [dockurr/windows](https://github.com/dockurr/windows) - Docker Windows container
 - Docker community for containerization technology
@@ -271,5 +271,3 @@ See the full license text at: https://www.gnu.org/licenses/gpl-3.0.html
 ---
 
 ⭐ If you find LSW useful, please consider giving it a star!
-
-For issues, questions, or contributions, please visit our [GitHub repository](https://github.com/robert19066/lsw).
