@@ -1,0 +1,19 @@
+services:
+    windows:
+        privileged: true
+        image: dockurr/windows
+        container_name: windows
+        environment:
+            VERSION: "xp"
+            DISK_SIZE: "20G"
+            RAM_SIZE: "4G"
+            CPU_CORES: "4"
+            USERNAME: "Xptest"
+            PASSWORD: "pass"
+            LANGUAGE: "English"
+            KEYBOARD: "en-US"
+            REGION: "en-US"
+            MANUAL_INSTALL: "N"
+        ports:
+            - "3389:3389"
+            - "8006:8006"

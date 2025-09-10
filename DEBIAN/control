@@ -1,8 +1,0 @@
-Package: lsw
-Version: 0.3-stable
-Section: utils
-Priority: optional
-Architecture: all
-Maintainer: robertcrs12 <andronic.robert12@gmail.com>
-Description: Linux Subsystems for Windows scripts
- A simple set of scripts to install and run Linux Subsystems for Windows (LSW).
