@@ -36,8 +36,8 @@ print_color() {
 print_banner() {
     clear
     print_color "$CYAN" "╔══════════════════════════════════════════════╗"
-    print_color "$CYAN" "║              LSW v4.1 Enhanced              ║"
-    print_color "$CYAN" "║        Linux Subsystems for Windows         ║"
+    print_color "$CYAN" "║                  LSW v4.5                    ║"
+    print_color "$CYAN" "║          Linux Subsystems for Windows        ║"
     print_color "$CYAN" "║            Docker-based VM Solution          ║"
     print_color "$CYAN" "╚══════════════════════════════════════════════╝"
     echo
@@ -144,7 +144,7 @@ view_logs() {
 config_wizard() {
     clear
     print_color "$CYAN" "╔══════════════════════════════════════════════╗"
-    print_color "$CYAN" "║            Configuration Wizard             ║"
+    print_color "$CYAN" "║            Configuration Wizard              ║"
     print_color "$CYAN" "╚══════════════════════════════════════════════╝"
     echo
     
@@ -300,6 +300,8 @@ show_system_info() {
     
     echo
     print_color "$WHITE" "LSW Configuration:"
+    print_color "$BLUE" "  LSW Version: 4.6 (Stable)" 
+    print_color "$BLUE" "Engine Version: 2"
     if [[ -f "$CONFIG_FILE" ]]; then
         print_color "$GREEN" "  ✓ Configuration file exists"
         local version=$(grep "VERSION:" "$CONFIG_FILE" | cut -d'"' -f2)
