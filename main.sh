@@ -233,6 +233,7 @@ services:
             - "8006:8006"
         volumes:
             - ./windows:/storage
+            - ./shared_storage:/data
         devices:
             - /dev/kvm
         cap_add:
