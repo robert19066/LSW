@@ -1,4 +1,4 @@
-# Linux Subsystems for Windows (LSW) v4.6
+# Linux Subsystems for Windows (LSW) v4.2
 
 **V5 BETA is in the releases page!**
 
