@@ -4,7 +4,7 @@
 # Version 4.1 - Improved interface and functionality
 
 set -euo pipefail
-chmod +x ./firefox.sh
+
 
 # Colors for better UI
 RED='\033[0;31m'
@@ -36,7 +36,7 @@ print_color() {
 print_banner() {
     clear
     print_color "$CYAN" "╔══════════════════════════════════════════════╗"
-    print_color "$CYAN" "║                  LSW v4.5                    ║"
+    print_color "$CYAN" "║                  LSW v5 BETA                 ║"
     print_color "$CYAN" "║          Linux Subsystems for Windows        ║"
     print_color "$CYAN" "║            Docker-based VM Solution          ║"
     print_color "$CYAN" "╚══════════════════════════════════════════════╝"
@@ -301,8 +301,8 @@ show_system_info() {
     
     echo
     print_color "$WHITE" "LSW Configuration:"
-    print_color "$BLUE" "  LSW Version: 4.6 (Stable)" 
-    print_color "$BLUE" "Engine Version: 2"
+    print_color "$BLUE" "  LSW Version: 5 BETA" 
+    print_color "$BLUE" "  Engine Version: 2"
     if [[ -f "$CONFIG_FILE" ]]; then
         print_color "$GREEN" "  ✓ Configuration file exists"
         local version=$(grep "VERSION:" "$CONFIG_FILE" | cut -d'"' -f2)

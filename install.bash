@@ -3,7 +3,7 @@ clear
 echo "LSW Installer"
 echo "============="
 echo "Engine version: V2.0"
-echo "CLI version: V3 STABLE"
+echo "CLI version: V5 BETA"
 echo "============="
 
 # Check for root privileges
