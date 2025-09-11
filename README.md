@@ -258,6 +258,11 @@ You are free to use, modify, and distribute this software, provided that any der
 
 See the full license text at: https://www.gnu.org/licenses/gpl-3.0.html
 
+## To note 📋
+
+- The commit and release notations are different,its just me being messy.
+- Only major releases will be published.
+
 ## 🙏 Special Thanks to:
 
 - [dockurr/windows](https://github.com/dockurr/windows) - Docker Windows container
