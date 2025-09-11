@@ -265,6 +265,13 @@ See the full license text at: https://www.gnu.org/licenses/gpl-3.0.html
 - The commit and release notations are different,its just me being messy.
 - Only major releases will be published.
 
+## Development path:
+- v5: More versions and customisation! Name change from LSW to USW(Unix Subsystems for Windows,since it can run on MacOS)
+- v5.5 We will introduce a possible MSE(Mac For Everyone) for Windows and Linux!
+- v6: MSE,USW will be merged into an VM software named VMLandia
+
+
+
 ## 🙏 Special Thanks to:
 
 - [dockurr/windows](https://github.com/dockurr/windows) - Docker Windows container
