@@ -1,6 +1,7 @@
 # Linux Subsystems for Windows (LSW) v4.2
 
 **V5 BETA 2 is in the releases page!**
+**All betas since v5 beta 2 will get in the `betas` branch!**
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0)
 [![Docker](https://img.shields.io/badge/Docker-Required-blue.svg)](https://docker.com)
